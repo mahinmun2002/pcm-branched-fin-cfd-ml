@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite the published journal article below."
+title: "Machine learning prediction of melting performance of phase change materials with branched fin designs in shell and tube thermal energy storage units"
+authors:
+  - given-names: "Mahin"
+    family-names: "Muntasim"
+  - given-names: "Arup"
+    family-names: "Das"
+  - given-names: "Md. Maruful Islam"
+    family-names: "Arnob"
+  - given-names: "Syeda Tanjila"
+    family-names: "Sarwar"
+  - given-names: "Misbah Uddin"
+    family-names: "Ahmed"
+  - given-names: "Suvro"
+    family-names: "Bhowmick"
+doi: "10.1016/j.est.2026.123267"
+year: 2026
+url: "https://doi.org/10.1016/j.est.2026.123267"
